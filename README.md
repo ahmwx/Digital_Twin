@@ -1,5 +1,34 @@
 # Digital Twin-Enabled Smart City Analytics Platform
 
+<p align="left">
+  <a href="https://github.com/ahmwx/Digital_Twin/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ahmwx/Digital_Twin/ci.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=CI" alt="CI Status" /></a>
+  <a href="https://digital-twin-iota-murex.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo on Vercel" /></a>
+  <a href="https://github.com/ahmwx/Digital_Twin/commits/main"><img src="https://img.shields.io/github/last-commit/ahmwx/Digital_Twin?style=flat-square&logo=github&color=334155&label=Last_Commit" alt="Last Commit" /></a>
+  <a href="https://github.com/ahmwx/Digital_Twin/issues"><img src="https://img.shields.io/github/issues/ahmwx/Digital_Twin?style=flat-square&color=2563EB&label=Issues" alt="Open Issues" /></a>
+  <img src="https://img.shields.io/badge/Actuation-Read--Only_Advisory-0F766E?style=flat-square" alt="Read-Only Advisory" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.11+" />
+  <img src="https://img.shields.io/badge/FastAPI-ASGI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-2.0-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/PostgreSQL-TimescaleDB_%2B_PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL TimescaleDB PostGIS" />
+  <img src="https://img.shields.io/badge/SQLite-WAL_Fallback-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite WAL" />
+  <img src="https://img.shields.io/badge/MQTT-Eclipse_Mosquitto-3C5280?style=flat-square&logo=eclipsemosquitto&logoColor=white" alt="Eclipse Mosquitto MQTT" />
+  <img src="https://img.shields.io/badge/Simulation-Eclipse_SUMO-2C5F2D?style=flat-square" alt="Eclipse SUMO" />
+  <img src="https://img.shields.io/badge/ML-XGBoost_%2B_Conformal-EA580C?style=flat-square" alt="XGBoost and Conformal Prediction" />
+  <img src="https://img.shields.io/badge/Optimization-SciPy_HiGHS-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=0F172A" alt="React 18" />
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 5" />
+  <img src="https://img.shields.io/badge/Vite-5-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 5" />
+  <img src="https://img.shields.io/badge/GIS_2D-MapLibre_%2B_Mapbox-396CB2?style=flat-square" alt="MapLibre GL JS and Mapbox GL JS" />
+  <img src="https://img.shields.io/badge/GIS_3D-CesiumJS-6CADDF?style=flat-square&logo=cesium&logoColor=white" alt="CesiumJS" />
+  <img src="https://img.shields.io/badge/Tests-Pytest_%2B_Vitest-475569?style=flat-square&logo=pytest&logoColor=white" alt="Pytest and Vitest" />
+</p>
+
 An evidence-backed urban decision-support and predictive intelligence platform that integrates road network mobility, commercial electrical microgrids, and ambient air quality into a unified operational engine.
 
 The platform continuously mirrors physical infrastructure conditions using event-driven MQTT sensor telemetry, forecasts speeds and energy demands 15, 30, and 60 minutes ahead via extreme gradient-boosted trees (XGBoost) with distribution-free Conformal Prediction uncertainty bands, and provides a microscopic what-if simulation sandbox (Eclipse SUMO) where city planners test mobility interventions in software before physical implementation.
