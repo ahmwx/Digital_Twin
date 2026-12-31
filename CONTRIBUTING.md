@@ -189,6 +189,6 @@ npm --prefix frontend run build
 ## 7. Questions and Support
 
 For questions, architectural guidance, or feature suggestions:
-- Check existing documentation in [docs/architecture.md](docs/architecture.md) and [PRD.md](PRD.md).
+- Check existing documentation in [docs/architecture.md](docs/architecture.md) and [docs/PRD.md](docs/PRD.md).
 - Browse future task roadmaps in [specifications/](specifications/) and [docs/tasks/](docs/tasks/).
 - Open an Issue using our domain task template.

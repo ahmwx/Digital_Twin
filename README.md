@@ -23,7 +23,7 @@ The platform is strictly a **read-only decision-support advisory system**. It wi
 
 The platform is engineered as a high-concurrency modular monolith with a resilient dual-engine persistence layer, real-time WebSocket distribution fabric, and an accessible React 18 / 3D Cesium photogrammetric operations console.
 
-### 2.1 End-to-End System Architecture Flowchart
+### 1.1 End-to-End System Architecture Flowchart
 
 ```mermaid
 flowchart TD
@@ -102,7 +102,7 @@ flowchart TD
 
 ---
 
-### 2.2 Text Architecture Representation
+### 1.2 Text Architecture Representation
 
 ```text
 +---------------------------------------------------------------------------------------------------+
@@ -171,7 +171,7 @@ flowchart TD
 
 ---
 
-### 2.3 Detailed Architectural Tier Breakdown
+### 1.3 Detailed Architectural Tier Breakdown
 
 1. **Tier 1: IoT Sensor and Autonomous Telemetry Tier**
    - Ingests direct measurements from induction loops, traffic signal controllers emitting SPaT over NTCIP 1202, commercial 3-phase power meters (415V line-to-line, 3600A), rooftop solar inverters, battery storage (BESS), and CAAQMS air quality stations.
@@ -263,7 +263,7 @@ The digital twin models the bidirectional physical interactions connecting these
 
 ---
 
-### 3.1 Traffic to Environment: Vehicle Kinematics, Emissions, and Dispersion
+### 2.1 Traffic to Environment: Vehicle Kinematics, Emissions, and Dispersion
 
 Vehicular exhaust emissions are not static constants; they are dynamic non-linear functions of vehicle space-mean speed, queue acceleration cycles, and traffic congestion states along each arterial link.
 
@@ -305,7 +305,7 @@ $$I_p = I_{\text{low}} + \left[ \frac{I_{\text{high}} - I_{\text{low}}}{C_{\text
 
 ---
 
-### 3.2 Traffic to Energy: Fleet Electrification, Customer Arrival, and Chiller Loads
+### 2.2 Traffic to Energy: Fleet Electrification, Customer Arrival, and Chiller Loads
 
 Traffic flow directly drives commercial electrical demand through two distinct physical coupling mechanisms: dynamic Electric Vehicle (EV) charging loads and occupant-driven building thermal gains.
 
@@ -352,7 +352,7 @@ $$P_{\text{headroom}}(t) = \sqrt{3} \cdot V_{\text{LL}} \cdot \big(I_{\text{rate
 
 ---
 
-### 3.3 Energy to Environment: Microclimate Heat Rejection and Clean Generation
+### 2.3 Energy to Environment: Microclimate Heat Rejection and Clean Generation
 
 Energy consumption in commercial facilities exerts a direct reciprocal impact on the ambient corridor microclimate and regional air quality.
 
@@ -372,7 +372,7 @@ Where $EF_{\text{grid,marginal}} \approx 0.82\text{ kg CO}_2\text{/kWh}$ represe
 
 ---
 
-### 3.4 Environmental Feedbacks to Traffic and Energy: Closed-Loop Governance
+### 2.4 Environmental Feedbacks to Traffic and Energy: Closed-Loop Governance
 
 The physical coupling is fully closed loop: environmental conditions exert direct thermodynamic and operational feedbacks onto both the energy microgrid and arterial traffic control.
 
@@ -405,7 +405,7 @@ The advisory engine recommends:
 
 ---
 
-### 3.5 Tri-Domain Physical Coupling Summary Matrix
+### 2.5 Tri-Domain Physical Coupling Summary Matrix
 
 | Primary Driving Domain | Impacted Domain | Physical Coupling Channel | Governing Mathematical Relationship | Physical Manifestation | Digital Twin Advisory Mitigation |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -460,46 +460,7 @@ Every module, service, API endpoint, and UI component strictly preserves five no
 
 ---
 
-## 5. Active Enhancement Tracks & Issue Roadmap
-
-The platform expands through two prioritized enhancement tracks covering 21 detailed engineering tasks:
-
-### Track 1: Intelligent Traffic Mobility & Adaptive Control (11 Tasks)
-Detailed directory: [docs/tasks/traffic-mobility/](docs/tasks/traffic-mobility/)
-
-| Task ID | Issue | Task Title | Spec Ref | Milestone | Scope | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `TASK-01` | [#2](https://github.com/AshrafGalaxy/Digital_Twin/issues/2) | Canonical Level of Service (LOS) & Hydrodynamic State Engine | Section 7.1 | Milestone 1 | Backend & Telemetry | Closed |
-| `TASK-08` | [#3](https://github.com/AshrafGalaxy/Digital_Twin/issues/3) | Real-Time Signal Phase and Timing (SPaT) Controller Feed Adapter | Section 7.3 | Milestone 1 | Backend & Telemetry | Closed |
-| `TASK-07` | [#4](https://github.com/AshrafGalaxy/Digital_Twin/issues/4) | Critical Infrastructure Structural Health Monitoring (SHM) Pipeline | Section 10.1 | Milestone 1 | Backend & Telemetry | Closed |
-| `TASK-11` | [#5](https://github.com/AshrafGalaxy/Digital_Twin/issues/5) | Location-Agnostic Study Area Onboarding & Network Topology Importer | Section 5 | Milestone 1 | Architecture & Backend | Open |
-| `TASK-02` | [#6](https://github.com/AshrafGalaxy/Digital_Twin/issues/6) | Webster Delay-Minimizing Adaptive Signal Timing Optimizer | Section 9.1 | Milestone 2 | Simulation & Control | Closed |
-| `TASK-03` | [#7](https://github.com/AshrafGalaxy/Digital_Twin/issues/7) | Arterial Two-Way Green Wave Progression & Offset Optimizer | Section 9.2 | Milestone 2 | Simulation & Control | Open |
-| `TASK-04` | [#8](https://github.com/AshrafGalaxy/Digital_Twin/issues/8) | SUMO TraCI Multimodal Transit Bus Routes & Priority Simulation | Section 7.2 | Milestone 2 | Simulation & Modeling | Open |
-| `TASK-05` | [#9](https://github.com/AshrafGalaxy/Digital_Twin/issues/9) | Multi-Horizon Quantile Queue Length Forecaster (XGBoost + TreeSHAP) | Section 8.1 | Milestone 3 | Machine Learning | Open |
-| `TASK-06` | [#10](https://github.com/AshrafGalaxy/Digital_Twin/issues/10) | Multimodal Transit Stop Crowd Flow & Dynamic Dwell Time Forecaster | Section 8.2 | Milestone 3 | Machine Learning | Open |
-| `TASK-09` | [#11](https://github.com/AshrafGalaxy/Digital_Twin/issues/11) | Deck.gl 3D Animated Signal Head & Approach Lane Queue Visualizer | Section 7.3, 11 | Milestone 4 | Frontend & UI | Open |
-| `TASK-10` | [#12](https://github.com/AshrafGalaxy/Digital_Twin/issues/12) | Human-in-the-Loop Operator Advisory Dossier & Audit Trail UI | Section 9.1, 9.2 | Milestone 4 | Frontend & UI | Closed |
-
-### Track 2: Energy Management & Microgrid Optimization (10 Tasks)
-Detailed directory: [docs/tasks/energy-microgrid/](docs/tasks/energy-microgrid/)
-
-| Task ID | Issue | Task Title | Spec Ref | Milestone | Scope | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `ENERGY-01` | [#13](https://github.com/AshrafGalaxy/Digital_Twin/issues/13) | Canonical Electrical Network Topology & Multi-Asset Telemetry Engine | Section 4, 5, 6 | Milestone 5 | Backend & Telemetry | Closed |
-| `ENERGY-02` | [#14](https://github.com/AshrafGalaxy/Digital_Twin/issues/14) | Electrical Bus Power Balance & Feeder Thermal Loading Engine | Section 7.1 | Milestone 5 | Backend & Telemetry | Closed |
-| `ENERGY-03` | [#15](https://github.com/AshrafGalaxy/Digital_Twin/issues/15) | 2R-2C ETP Building Thermal Network & Dynamic Occupancy Setback Engine | Section 7.2, 7.3 | Milestone 6 | Simulation & Control | Open |
-| `ENERGY-05` | [#16](https://github.com/AshrafGalaxy/Digital_Twin/issues/16) | Solar PV Generation & Irradiance Physical Forecasting Engine | Section 8.2 | Milestone 6 | Machine Learning | Open |
-| `ENERGY-04` | [#17](https://github.com/AshrafGalaxy/Digital_Twin/issues/17) | Multi-Horizon Quantile Facility Load Forecaster (15m to 24h) | Section 8.1 | Milestone 7 | Machine Learning | Open |
-| `ENERGY-06` | [#18](https://github.com/AshrafGalaxy/Digital_Twin/issues/18) | BESS Battery Arbitrage & Time-of-Use Peak Shaving Optimizer | Section 9.1 | Milestone 7 | Optimization & Control | Open |
-| `ENERGY-07` | [#19](https://github.com/AshrafGalaxy/Digital_Twin/issues/19) | Grid Safety Interlocks & OpenADR / Modbus Failsafe Dispatch Gateway | Section 9.2, 9.3 | Milestone 8 | Backend & Telemetry | Open |
-| `ENERGY-08` | [#20](https://github.com/AshrafGalaxy/Digital_Twin/issues/20) | Interactive Microgrid Single-Line Diagram (SLD) & Power Flow Canvas | Section 4, 11 | Milestone 8 | Frontend & UI | Open |
-| `ENERGY-09` | [#21](https://github.com/AshrafGalaxy/Digital_Twin/issues/21) | Building Floorplate 3D/2D Thermal Comfort & Occupancy Visualizer | Section 7.2, 11 | Milestone 8 | Frontend & UI | Open |
-| `ENERGY-10` | [#22](https://github.com/AshrafGalaxy/Digital_Twin/issues/22) | Human-in-the-Loop Demand-Response Advisory Dossier & Audit UI | Section 9.2, 10 | Milestone 8 | Frontend & UI | Closed |
-
----
-
-## 6. Quickstart: Running the Platform
+## 5. Quickstart: Running the Platform
 
 ### Option A: Local Development (Windows / PowerShell)
 ```powershell
@@ -524,7 +485,7 @@ docker compose --profile full up -d
 
 ---
 
-## 7. Repository Directory Structure
+## 6. Repository Directory Structure
 
 ```text
 ├── .github/                        # GitHub Actions CI, issue & PR templates
@@ -537,7 +498,8 @@ docker compose --profile full up -d
 │   ├── ENVIRONMENT_MANAGEMENT.md   # Air quality & environmental monitoring blueprint
 │   ├── WATER_MANAGEMENT.md         # Municipal water distribution blueprint
 │   └── WASTE_MANAGEMENT.md         # Solid waste collection & routing blueprint
-├── docs/                           # Architecture blueprints and task directories
+├── docs/                           # Architecture blueprints, PRD, and task directories
+│   ├── PRD.md                      # Executive Product Requirements Document
 │   ├── architecture.md             # Technical architecture and DB schemas
 │   └── tasks/                      # Modular engineering implementation task directories
 │       ├── traffic-mobility/       # 11 engineering tasks for Traffic Mobility (Tasks 01 to 11)
@@ -560,11 +522,10 @@ docker compose --profile full up -d
 ├── ml/                             # XGBoost training pipelines, models, and evaluators
 ├── infrastructure/                 # Docker Compose, Mosquitto, and database configs
 ├── scripts/                        # Development utilities and synthetic stream runners
-├── tests/                          # 25 modular pytest suites (239 hermetic tests)
+├── tests/                          # 68 modular pytest test suites
 ├── CONTRIBUTING.md                 # Developer onboarding and contribution guidelines
 ├── SECURITY.md                     # Platform vulnerability reporting and security policy
 ├── AGENTS.md                       # Mandatory operating rules and architectural invariants
-├── PRD.md                          # Executive Product Requirements Document
 ├── compose.yaml                    # Multi-container Docker Compose configuration
 ├── start_dev.ps1                   # One-click PowerShell local development launcher
 └── README.md                       # Root system overview, architecture diagram & navigation
@@ -572,6 +533,6 @@ docker compose --profile full up -d
 
 ---
 
-## 8. License & Ethics Notice
+## 7. License & Ethics Notice
 
 This project is an academic research and engineering prototype. Data from OpenStreetMap is licensed under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/). All external benchmark datasets are cataloged with explicit licenses and restrictions in `data/manifests/DATASET_REGISTRY.md`.
