@@ -2,13 +2,13 @@
 
 <p align="left">
   <a href="https://github.com/ahmwx/Digital_Twin/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ahmwx/Digital_Twin/ci.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=CI" alt="CI Status" /></a>
-  <a href="https://digital-twin-iota-murex.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo on Vercel" /></a>
-  <a href="https://github.com/ahmwx/Digital_Twin/commits/main"><img src="https://img.shields.io/github/last-commit/ahmwx/Digital_Twin?style=flat-square&logo=github&color=334155&label=Last_Commit" alt="Last Commit" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.11+" />
   <img src="https://img.shields.io/badge/FastAPI-ASGI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-TimescaleDB-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL TimescaleDB" />
   <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=0F172A" alt="React 18" />
-  <img src="https://img.shields.io/badge/Actuation-Read--Only_Advisory-0F766E?style=flat-square" alt="Read-Only Advisory" />
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 5" />
+  <img src="https://img.shields.io/badge/Eclipse_SUMO-Simulation-2C5F2D?style=flat-square" alt="Eclipse SUMO" />
+  <img src="https://img.shields.io/badge/XGBoost-ML-EA580C?style=flat-square" alt="XGBoost" />
 </p>
 
 An evidence-backed urban decision-support and predictive intelligence platform that integrates road network mobility, commercial electrical microgrids, and ambient air quality into a unified operational engine.
