@@ -4,6 +4,7 @@
   <a href="https://github.com/ahmwx/Digital_Twin/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ahmwx/Digital_Twin/ci.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=CI" alt="CI Status" /></a>
   <a href="https://digital-twin-iota-murex.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo on Vercel" /></a>
   <a href="https://github.com/ahmwx/Digital_Twin/commits/main"><img src="https://img.shields.io/github/last-commit/ahmwx/Digital_Twin?style=flat-square&logo=github&color=334155&label=Last_Commit" alt="Last Commit" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.11+" />
   <img src="https://img.shields.io/badge/FastAPI-ASGI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=0F172A" alt="React 18" />
@@ -526,6 +527,7 @@ docker compose --profile full up -d
 ├── CONTRIBUTING.md                 # Developer onboarding and contribution guidelines
 ├── SECURITY.md                     # Platform vulnerability reporting and security policy
 ├── AGENTS.md                       # Mandatory operating rules and architectural invariants
+├── LICENSE                         # MIT License (source code)
 ├── compose.yaml                    # Multi-container Docker Compose configuration
 ├── start_dev.ps1                   # One-click PowerShell local development launcher
 └── README.md                       # Root system overview, architecture diagram & navigation
@@ -535,4 +537,4 @@ docker compose --profile full up -d
 
 ## 7. License & Ethics Notice
 
-This project is an academic research and engineering prototype. Data from OpenStreetMap is licensed under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/). All external benchmark datasets are cataloged with explicit licenses and restrictions in `data/manifests/DATASET_REGISTRY.md`.
+Source code in this repository is licensed under the [MIT License](LICENSE) (`Copyright (c) 2026 Digital Twin-Enabled Smart City Analytics Team`). This project is an academic research and engineering prototype. Data from OpenStreetMap is licensed under the [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/). All external benchmark datasets are cataloged with explicit licenses and restrictions in `data/manifests/DATASET_REGISTRY.md`.
